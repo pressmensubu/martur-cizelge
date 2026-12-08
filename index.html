@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MARTUR Sefer Çizelgesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">MARTUR <span>Sefer Programı</span></div>
+    <div class="month-nav">
+      <button id="prev" title="Önceki ay">‹</button>
+      <input type="month" id="month">
+      <button id="next" title="Sonraki ay">›</button>
+    </div>
+    <nav id="tabs"></nav>
+    <span id="live" class="off">● Bağlanıyor…</span>
+    <div class="hist" id="hist"></div>
+    <div class="auth" id="auth"></div>
+  </header>
+  <main id="main"></main>
+  <div id="print-area"></div>
+  <div id="toast" hidden></div>
+  <script>window.STATIK = true;</script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
